@@ -4,13 +4,15 @@
 
 ## Design philosophy
 
-Start with the finding most likely to change a colleague’s judgment. Let one scientific question guide both the abstract and the introduction.
+Writing begins with a question. What will a fellow scientist see differently after reading this paper?
 
-**The abstract** gives the answer. Use the decisive evidence to show what a new mechanism explains or what a new design brings under control. Close with what researchers can now predict, design or test.
+**Build the paper around the discovery.** Work back from the most revealing finding to the central scientific question. Let the argument determine what to include and in what order. The abstract gives the answer, the introduction explains why it matters, the results and discussion develop the evidence and mechanism, and the conclusion opens a path for further inquiry.
 
-**The introduction** explains why the question matters. Trace how prior work brought the problem into focus, explain what makes it difficult and identify the evidence that would distinguish competing explanations. Let the research design follow from that reasoning. Use up to four paragraphs by default.
+**Make the reasoning visible.** Explain how a change in conditions affects the underlying process, how a decisive comparison distinguishes competing explanations and how the insight informs a testable prediction or design.
 
-State the findings, conditions and evidence directly. Preserve contrary observations and uncertainty. Keep defensive language, rhetorical retreats and scope disclaimers out of the manuscript.
+**Let language serve scientific judgment.** Use concrete subjects and precise verbs. Carry an idea from one sentence into the next. Preserve contrary observations and uncertainty. State the supported conclusion directly, without defensive commentary, scope disclaimers or rhetorical retreats.
+
+The research guides the structure, rhythm and level of detail. The skill offers editorial principles and leaves authors free to choose how to tell the story.
 
 ## Installation
 
